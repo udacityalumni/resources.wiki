@@ -1,8 +1,16 @@
 ## Front End Resources
 
 ### React
+React JS provides a declarative API for making dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
+
+As part of the platform team, [Andreas Daiminger](https://github.com/adai183) and [Ryan Collins](https://github.com/RyanCCollins) are providing much of the tooling and boilerplate required to get started with using React best practices.  This includes, a starter project, build process, style guides and React component generators. More information on these tools will be provided in this wiki.
+
+* [Official Documentation](https://facebook.github.io/react/)
 
 ### Redux
+Redux provides a simple API to incorporate a stateless unidirectional data flow architecture.
+* [Official Documentation](http://redux.js.org/)
+* [Getting started with Redux - Egghead Series](https://egghead.io/courses/getting-started-with-redux)
 
 ### ECMAScript (ES6-7):
 We recommend that our projects adopt stable features of the [ECMAScript specification](http://www.ecmascript.org/) as they are released to the public.  We will use Babel until all of the desired features are included in the majority of web browsers. 
