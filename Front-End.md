@@ -7,7 +7,7 @@ As part of the platform team, [Andreas Daiminger](https://github.com/adai183) an
 
 React includes fantastic [Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en), the usage of which is highly encouraged.
 
-#### Documentation
+#### Resources / Documentation
 * [Official Documentation](https://facebook.github.io/react/)
 
 ### Redux
@@ -15,7 +15,7 @@ Redux provides a simple API to incorporate a stateless unidirectional data flow 
 
 Redux includes fantastic [Developer Tools](https://github.com/gaearon/redux-devtools), which can be used to monitor your application state and even [travel through time](https://onsen.io/blog/react-redux-devtools-with-time-travel/)!  There are plenty of use-cases for the developer tools and their usage is highly encouraged.
 
-#### Documentation
+#### Resources / Documentation
 * [Official Documentation](http://redux.js.org/)
 * [Getting started with Redux - Egghead Series](https://egghead.io/courses/getting-started-with-redux)
 
