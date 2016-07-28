@@ -23,6 +23,7 @@ If you need to, please take a look at the following resources regarding ES6.
 * [ES6 in 350 Bullet Points](https://ponyfoo.com/articles/es6)
 * [ES6 And Beyond](https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20%26%20beyond) from the YDKJS Series by Kyle Simpson.
 * [ES6 for Everyone](https://es6.io/) Although a paid course, the ES6 for everyone series is very in depth.
+
 ### Boilerplate
 
 ### Tooling
