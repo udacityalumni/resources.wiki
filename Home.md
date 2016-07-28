@@ -25,7 +25,7 @@ TODO: Link to guide for documentation tools and best practices here
 - Readme
 - Self documenting code
 
-## Architectures
+## Technological Resources
 ### High Level App Architecture
 TODO: Describe high level architecture and link to page here.
 
