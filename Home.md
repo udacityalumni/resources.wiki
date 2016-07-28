@@ -4,27 +4,8 @@ This wiki serves as a source of truth for the alumni web application project. We
 
 # Project Resources
 
-## Architectures
-### High Level App Architecture
-TODO: Describe high level architecture and link to page here.
-
-### Front End
-TODO: Describe architecture, technologies, style guides, etc. for Front End and link to page here.
-
-### Back End
-TODO: Describe architecture, technologies, style guides, etc. for Back End and link to page here.
-
-### Devops
-TODO: If need be, separate out DevOps concerns here.
-
-### QA / Code Reviews
-TODO: Link to resources for QA and code reviews here
-- Pre Hooks
-- Testing
-- Code Reviews
-- Automation
-
-## Communication
+## Team Wide Resources
+### Communication
 TODO: Link to resources for communication here
 - Slack
 * * Setting up webhooks
@@ -44,5 +25,22 @@ TODO: Link to guide for documentation tools and best practices here
 - Readme
 - Self documenting code
 
-### Misc.
-TODO: Link to anything else here
+## Architectures
+### High Level App Architecture
+TODO: Describe high level architecture and link to page here.
+
+### Front End
+TODO: Describe architecture, technologies, style guides, etc. for Front End and link to page here.
+
+### Back End
+TODO: Describe architecture, technologies, style guides, etc. for Back End and link to page here.
+
+### Devops
+TODO: If need be, separate out DevOps concerns here.
+
+### QA / Code Reviews
+TODO: Link to resources for QA and code reviews here
+- Pre Hooks
+- Testing
+- Code Reviews
+- Automation
