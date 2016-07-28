@@ -8,11 +8,11 @@ This wiki serves as a source of truth for the alumni web application project. We
 ### Communication
 TODO: Link to resources for communication here
 - Slack
-* * Setting up webhooks
+  * Setting up webhooks
 - Email List
 - Scrum
-* * Standups
-* * Issue Tracking
+  * Standups
+  * Issue Tracking
 
 ### Collaborative Tools
 TODO: Link to guides for using collaboration tools here
