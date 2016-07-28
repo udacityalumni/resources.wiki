@@ -4,8 +4,25 @@
 
 ### Redux
 
-### ES6
+### ECMAScript (ES6-7):
+We recommend that our projects adopt stable features of the [ECMAScript specification](http://www.ecmascript.org/) as they are released to the public.  We will use Babel until all of the desired features are included in the majority of web browsers. 
 
+An example of the [Babel presets](https://github.com/RyanCCollins/react-redux-simple-starter/blob/master/package.json) we have used is as follows
+```
+  "babel": {
+    "presets": [
+      "es2015",
+      "react",
+      "stage-0"
+    ]
+  }
+```
+
+If you need to, please take a look at the following resources regarding ES6.
+* [ES6 Features](http://es6-features.org/)
+* [ES6 in 350 Bullet Points](https://ponyfoo.com/articles/es6)
+* [ES6 And Beyond](https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20%26%20beyond) from the YDKJS Series by Kyle Simpson.
+* [ES6 for Everyone](https://es6.io/) Although a paid course, the ES6 for everyone series is very in depth.
 ### Boilerplate
 
 ### Tooling
