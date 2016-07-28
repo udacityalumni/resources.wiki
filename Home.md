@@ -4,7 +4,14 @@ This wiki serves as a source of truth for the alumni web application project. We
 
 # Project Resources
 
-### Communication
+## Architectures
+### High Level App Architecture
+
+### Front End
+
+### Back End
+
+## Communication
 - Slack
 - Email List
 - Meetings
