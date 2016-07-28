@@ -5,10 +5,15 @@ React JS provides a declarative API for making dynamic html views. We intend to 
 
 As part of the platform team, [Andreas Daiminger](https://github.com/adai183) and [Ryan Collins](https://github.com/RyanCCollins) are providing much of the tooling and boilerplate required to get started with using React best practices.  This includes, a starter project, build process, style guides and React component generators. More information on these tools will be provided in this wiki.
 
+React includes fantastic [Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en), the usage of which is highly encouraged.
+
 * [Official Documentation](https://facebook.github.io/react/)
 
 ### Redux
 Redux provides a simple API to incorporate a stateless unidirectional data flow architecture.
+
+Redux includes fantastic [Developer Tools](https://github.com/gaearon/redux-devtools), which can be used to monitor your application state and even [travel through time](https://onsen.io/blog/react-redux-devtools-with-time-travel/)!  There are plenty of use-cases for the developer tools and their usage is highly encouraged.
+
 * [Official Documentation](http://redux.js.org/)
 * [Getting started with Redux - Egghead Series](https://egghead.io/courses/getting-started-with-redux)
 
