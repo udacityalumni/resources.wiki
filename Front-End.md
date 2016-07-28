@@ -3,7 +3,7 @@
 ### React
 React JS provides a declarative API for making dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
 
-As part of the platform team, [Andreas Daiminger](https://github.com/adai183) and [Ryan Collins](https://github.com/RyanCCollins) are providing much of the tooling and boilerplate required to get started with using React best practices.  This includes, a starter project, build process, style guides and React component generators. More information on these tools will be provided in this wiki.
+As part of the platform team, [Andreas Daiminger](https://github.com/adai183) and [Ryan Collins](https://github.com/RyanCCollins) are providing much of the tooling and boilerplate required to get started with using React best practices.  This includes: a starter project, a build process, style guides and even scaffolding / code generation. More information on these tools will be provided in this wiki.
 
 React includes fantastic [Developer Tools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en), the usage of which is highly encouraged.
 
