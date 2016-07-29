@@ -38,8 +38,7 @@ The workflow for submitting a Pull Request is as follows:
 
 4. Once the master branch is merged into your local branch, you can submit a Pull Request on github and both our automated git hooks and a QA team member will review your code to ensure it meets quality standards before we pull it into the Master branch.
 
-It's understandable if this process is bewildering to you the first time around.  Team leaders and mentors will be there to guide you through the process and if you need to, please review the Udacity [How to Use Git and GitHub
-(https://www.udacity.com/course/how-to-use-git-and-github--ud775) course.
+It's understandable if this process is bewildering to you the first time around.  Team leaders and mentors will be there to guide you through the process and if you need to, please review the Udacity [How to Use Git and GitHub](https://www.udacity.com/course/how-to-use-git-and-github--ud775) course.
 
 ### Documentation
 - Issue Tracker
