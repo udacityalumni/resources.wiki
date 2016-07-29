@@ -16,7 +16,7 @@ To clarify a bit about what this looks like in practice, generally each reposito
 ### Example Git Workflow
 1.  Pull the remote master branch down to your local computer. `git pull origin master`.  
   * One impediment to this would be if you have files that have not been staged or commit into a branch.  This is one reason it's important to commit often and at regular intervals throughout the day.
-2.  When your local branch has been updated from the remote master branch, it is then safe to branch into your feature branch. `git checkout -b feat_rc_feature_name`
+2.  When your local branch has been updated from the remote master branch, it is then safe to branch into your feature branch.  An example of a command to [create a branch](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell): `git checkout -b feat_rc_feature_name`
   * To clarify, the name of your branch has the following anatomy
 feat - indicating that it is a feature branch.  Similarly, you may prefix the branch name with any of the allowed commit message types as indicated in the [Udacity Git Style Guide](https://udacity.github.io/git-styleguide/).
 rc - your initials, to indicate that you were the primary developer working on the branch
