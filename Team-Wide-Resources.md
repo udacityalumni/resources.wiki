@@ -8,7 +8,7 @@
 ### Collaborative Tools
 ***
 
-#### Git
+### Git
 Version control tools, such as Git, enable a team of distributed software engineers to collaborate effectively while minimizing the effort of maintaining the source code manually.  The below guide acts as a resource to outline the best practices in using Git as our distributed source control tool of choice.
 
 #### Recommended Workflow
@@ -21,7 +21,7 @@ The above referenced guide to the feature branch and the [centralized](https://w
 
 To clarify about what this looks like in practice, generally each repository will have one Master branch that is always the source of truth for the most up-to-date version of the code.  During a typical development session, a developer will work on an isolated feature or set of features. When doing so, the developer will start the session with a localized copy of the main repository and will create a branch to work from for the remainder of the development session.
 
-### Example Git Workflow
+#### Example Git Workflow
 1.  Pull the remote master branch down to your local computer. `git pull origin master`.  
   * One impediment to this would be if you have files that have not been staged or commit into a branch.  This is one reason it's important to commit often and at regular intervals throughout the development session.
 2.  When your local branch has been updated from the remote master branch, it is then safe to branch into your feature branch.  The following is an example of a command to [create a branch](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell): `git checkout -b feat_rc_feature_name`
