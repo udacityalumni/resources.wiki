@@ -2,7 +2,7 @@
 ![Udacity Alumni Loves React](https://github.com/RyanCCollins/cdn/blob/master/alumni-webapp/udacity-heart-react.png?raw=true)
 
 ### React
-React JS provides a declarative API for making dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
+React JS provides a declarative API for building dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
 
 As part of the platform team, [Andreas Daiminger](https://github.com/adai183) and [Ryan Collins](https://github.com/RyanCCollins) are providing much of the tooling and boilerplate required to get started with using React best practices.  This includes: a starter project, a build process, style guides and even scaffolding / code generation. More information on these tools will be provided in this wiki.
 
