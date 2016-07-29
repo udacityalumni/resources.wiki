@@ -29,6 +29,7 @@ feature_name - a snake case name of the feature(s) that is/are being implemented
 4.  When you feel that your feature has been significantly implemented, or it is a natural breaking point (say at the end of a day), you may submit a request to pull your code into the master repository.  
 
 The workflow for submitting a Pull Request is as follows:
+
 1. First and foremost, in order to avoid the possibility of a merge conflict within the Master branch, you will be asked to fetch the remote master branch `git fetch origin master`
 
 2. Next, merge the Master branch into your branch by running `git merge master` while being checked out on your local feature branch.
