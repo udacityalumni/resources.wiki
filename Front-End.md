@@ -52,6 +52,6 @@ If you need to, please take a look at the following resources regarding ES6.
 We use the [ESLint AirBnb Configuration](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) as a starting point for our project's style guide and best practices.  With the proper tooling setup, there is absolutely no need to memorize all of the rules.  Instead, you can use the power of static analysis to alert you via the [command line](http://eslint.org/docs/user-guide/command-line-interface) and the [editor integrations](http://eslint.org/docs/user-guide/integrations) when you have violated the style guide / best practices.
 
 ### Style Guide
-We follow the AirBnb [JavaScript](https://github.com/airbnb/javascript) and [React / JSX](https://github.com/airbnb/javascript/tree/master/react) Style Guides.  We strongly encourage that every Front End Contributor reads these guides and also encourage an open dialog.  
+We follow the AirBnb [JavaScript](https://github.com/airbnb/javascript) and [React / JSX](https://github.com/airbnb/javascript/tree/master/react) Style Guides.  We strongly encourage that every Front End Contributor reads these guides and also encourage an open dialog regarding style among the entire community.  
 
 The built in tooling with ESLint and the Git pre-commit hooks will enforce these best practices and style guides. If any of the rules enforced by the style guide is not clear, please consult one of your team leaders.
