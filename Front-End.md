@@ -1,4 +1,5 @@
 ## Front End Resources
+![Udacity Alumni Loves React](https://github.com/RyanCCollins/cdn/blob/master/alumni-webapp/udacity-heart-react.png?raw=true)
 
 ### React
 React JS provides a declarative API for making dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
