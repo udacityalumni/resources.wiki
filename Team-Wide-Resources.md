@@ -23,7 +23,7 @@ feat - indicating that it is a feature branch (See below for other possible pref
 rc - your initials, to indicate that you were the primary developer working on the branch
 feature_name - a snake case name of the feature(s) that is/are being implemented by the branch.
 ```
-* Similarly, you may prefix the branch name with any of the allowed commit message types as indicated in the [Udacity Git Style Guide](https://udacity.github.io/git-styleguide/)
+* Similarly, you may prefix the branch name with any of the allowed commit message types as indicated in the [Udacity Git Style Guide](https://udacity.github.io/git-styleguide/), i.e. fix, docs, chore are common for non feature branches.
 
 3. Throughout the development of said feature, commit often with descriptive messages that match the [style guide](https://udacity.github.io/git-styleguide/).
 4.  When you feel that your feature has been significantly implemented, or it is a natural breaking point (say at the end of a day), you may submit a request to pull your code into the master repository.  
