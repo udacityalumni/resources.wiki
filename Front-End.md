@@ -41,10 +41,12 @@ If you need to, please take a look at the following resources regarding ES6.
 * [ES6 for Everyone](https://es6.io/) Although a paid course, the ES6 for everyone series is very in depth.
 
 ### Boilerplate
+The Front End platforms team has setup an awesome boilerplate for this project.  Documentation for the boilerplate is [available here](https://github.com/RyanCCollins/scalable-react-boilerplate).  Please see the [generators section](#Generators) below and in the boilerplate's documentation page for details about code generation and scaffolding.
 
 ### Tooling
+We are using Webpack, babel and a whole fleet of Front End tools that make the development process a breeze.  All of the tooling is included with the repository.  As mentioned elsewhere, to get the most out of the tools, you should make sure that you install the [ESLint Plugin](https://github.com/AtomLinter/linter-eslint) for your text editor and also install the [React Devtools](https://github.com/facebook/react-devtools) and also the [Redux Devtools](https://github.com/gaearon/redux-devtools) packages in your web browser.
 
-### Generator
+### Generators
 
 ### Testing
 
