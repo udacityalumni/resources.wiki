@@ -12,3 +12,8 @@ Using Docker, we aim to employ a micro-service architecture, eliminating the dep
 ## Testing
 RSpec is generally recognized as the industry standard for testing rails since it lets you right your tests as if they are specifications.  Rspec will be including with the starter project.
 * [Article on Testing Rails w/ Rspec](https://robots.thoughtbot.com/how-we-test-rails-applications)
+
+### Linting and Static Analysis
+The starter project has been setup to use a few important tools to ensure code quality, namely [Rubocop](https://github.com/bbatsov/rubocop#cops) and [RubyCritic](https://github.com/whitesmith/rubycritic).  Rubocop is built right into the testing process of the app, so please make sure to use it and by running `rake validate`, which runs the unit tests and the linter.
+
+RubyCritic can solve code smells early on and it is installed with the app.  Please see the documentation for how to use it.  At stages throughout the development, we will meet to discuss the results of RubyCritic's analysis, so although you don't need to check it throughout the day, it will be important to monitor it occasionally so we can catch as many mistakes early on.
