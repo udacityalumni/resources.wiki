@@ -41,14 +41,33 @@ If you need to, please take a look at the following resources regarding ES6.
 * [ES6 for Everyone](https://es6.io/) Although a paid course, the ES6 for everyone series is very in depth.
 
 ### Boilerplate
-The Front End platforms team has setup an awesome boilerplate for this project.  Documentation for the boilerplate is [available here](https://github.com/RyanCCollins/scalable-react-boilerplate).  Please see the [generators section](#Generators) below and in the boilerplate's documentation page for details about code generation and scaffolding.
+The Front End platforms team has setup an awesome boilerplate for this project.  Documentation for the boilerplate is [available here](https://github.com/RyanCCollins/scalable-react-boilerplate).  Please see the [generators section](https://github.com/udacityalumni/resources/wiki/Front-End#generators) below and in the boilerplate's documentation page for details about code generation and scaffolding.
 
 ### Tooling
 We are using Webpack, babel and a whole fleet of Front End tools that make the development process a breeze.  All of the tooling is included with the repository.  As mentioned elsewhere, to get the most out of the tools, you should make sure that you install the [ESLint Plugin](https://github.com/AtomLinter/linter-eslint) for your text editor and also install the [React Devtools](https://github.com/facebook/react-devtools) and also the [Redux Devtools](https://github.com/gaearon/redux-devtools) packages in your web browser.
 
 ### Generators
+Thanks to [Andreas Daiminger](https://github.com/adai), we have some brilliant React / Redux code generation tools.  Please see [the generator documentation](https://github.com/RyanCCollins/scalable-react-boilerplate#generators).  If you find that you don't use the generators, please ensure that you follow the file structure for components so that our project remains modular and follows the best practices set forward by the platforms team.
+
+If you need a reference for the file structure, please refer to the original boilerplate project: [Components](https://github.com/RyanCCollins/scalable-react-boilerplate/tree/master/app/src/components/FeatureFirstComponent) and [Containers](https://github.com/RyanCCollins/scalable-react-boilerplate/tree/master/app/src/containers/FeatureFirstContainer).
 
 ### Testing
+We are encouraging TDD with this project and will be using a multitude of testing tools to enable full test coverage for our apps.  Our [boilerplate / starter project](https://github.com/RyanCCollins/scalable-react-boilerplate) has all of this enabled and configured by default, but a solid understanding of the technology is encouraged
+
+#### Testing Stack / Libraries used
+* [Expect](https://github.com/mjackson/expect) Assertion Library that lets you write better assertions
+* [Enzyme](https://github.com/airbnb/enzyme) Enzyme is a JavaScript Testing utility for React that makes it easier to assert, manipulate, and traverse your React Components' output.
+* [Karma](https://karma-runner.github.io/1.0/index.html) Test runner - The main goal for Karma is to bring a productive testing environment to developers. 
+* [Mocha](https://mochajs.org/) is a feature-rich JavaScript test framework running on Node and in Browser
+
+#### Testing Pipeline
+Individual developers will be expected to only submit code when it has past all tests.  On top of that, developers will work with their team to come up with a strategy for writing tests before implementing features throughout the development of the project.  Please talk with your team leader if you are unclear on how you should approach testing.
+
+We will be adding pre-commit hooks to ensure that all tests pass and that all code is sufficiently linted prior to submission to the master branches in the repositories.
+
+TDD Resources
+* [Learn TDD](https://github.com/dwyl/learn-tdd)
+* [Functional Unit Testing](https://www.sitepoint.com/javascript-testing-unit-functional-integration/)
 
 ### Best Practices
 We use the [ESLint AirBnb Configuration](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb) as a starting point for our project's style guide and best practices.  With the proper tooling setup, there is absolutely no need to memorize all of the rules.  Instead, you can use the power of static analysis to alert you via the [command line](http://eslint.org/docs/user-guide/command-line-interface) and the [editor integrations](http://eslint.org/docs/user-guide/integrations) when you have violated the style guide / best practices.
