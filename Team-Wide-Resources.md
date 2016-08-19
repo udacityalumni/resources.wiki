@@ -1,9 +1,12 @@
 ## Team Wide Resources
 
 ### Communication
-***
-
-
+We have several channels setup on slack for the various groups.
+- [Udacity Alumni Slack](https://udacityalumni.slack.com)
+- [Back End Team](https://udacityalumni.slack.com/messages/web-app-backend/)
+- [Front End Team](https://udacityalumni.slack.com/messages/web-app-frontend/)
+- [Dev Ops Team](https://udacityalumni.slack.com/messages/web-app-devops/)
+- [Leadership](https://udacityalumni.slack.com/messages/web-app-leads/)
 
 ### Collaborative Tools
 ***
