@@ -10,6 +10,11 @@ React includes fantastic [Developer Tools](https://chrome.google.com/webstore/de
 
 #### Resources / Documentation
 * [Official Documentation](https://facebook.github.io/react/)
+* [ReactJS Fundamentals](http://courses.reactjsprogram.com/courses/reactjsfundamentals) A superb course that goes over the basics of React.  Please be aware, however, that this course uses ES5 and we are intending to use ES2015 / ES6.
+* [React for Beginners](https://reactforbeginners.com/) Wes Bos is Boss
+* [Learn Redux](https://learnredux.com/)
+* [Advanced React, Redux and ES6](https://app.pluralsight.com/library/courses/react-redux-react-router-es6/table-of-contents)
+* [Egghead Redux](https://egghead.io/courses/getting-started-with-redux)
 
 ### Redux
 Redux provides a simple API to incorporate a stateless unidirectional data flow architecture.
