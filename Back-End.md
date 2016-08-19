@@ -10,7 +10,7 @@ Using Docker, we aim to employ a micro-service architecture, eliminating the dep
 * [Building Microservices](https://blog.codeship.com/building-microservices-docker-rails-api-gem/) with Rails version 5 API Only and Docker.
 
 ## Testing
-RSpec is generally recognized as the industry standard for testing rails since it lets you write your tests as if they are specifications.  Rspec will be including with the starter project.
+RSpec is generally recognized as the industry standard for testing rails since it lets you write your tests as if they are specifications.  Rspec is configured with the starter project.
 * [Article on Testing Rails w/ Rspec](https://robots.thoughtbot.com/how-we-test-rails-applications)
 
 ### Linting and Static Analysis
