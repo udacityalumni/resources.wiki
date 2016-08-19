@@ -8,9 +8,6 @@ We have several channels setup on slack for the various groups.
 - [Dev Ops Team](https://udacityalumni.slack.com/messages/web-app-devops/)
 - [Leadership](https://udacityalumni.slack.com/messages/web-app-leads/)
 
-### Collaborative Tools
-***
-
 ### Git
 Version control tools, such as Git, enable a team of distributed software engineers to collaborate effectively while minimizing the effort of maintaining the source code manually.  The below guide acts as a resource to outline the best practices in using Git as our distributed source control tool of choice.
 
