@@ -8,6 +8,10 @@ We have several channels setup on slack for the various groups.
 - [Dev Ops Team](https://udacityalumni.slack.com/messages/web-app-devops/)
 - [Leadership](https://udacityalumni.slack.com/messages/web-app-leads/)
 
+### Project Management
+We will be using Github primarily for our project management.  Included in each of the respective repositories is a Projects section.  By clicking on the Projects button, you will be shown a kanban style project management tool, which we will be using to track our progress.
+
+
 ### Git
 Version control tools, such as Git, enable a team of distributed software engineers to collaborate effectively while minimizing the effort of maintaining the source code manually.  The below guide acts as a resource to outline the best practices in using Git as our distributed source control tool of choice.
 
