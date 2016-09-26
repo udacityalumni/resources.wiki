@@ -9,7 +9,11 @@ We have several channels setup on slack for the various groups.
 - [Leadership](https://udacityalumni.slack.com/messages/web-app-leads/)
 
 ### Project Management
-We will be using Github primarily for our project management.  Included in each of the respective repositories is a Projects section.  By clicking on the Projects button, you will be shown a kanban style project management tool, which we will be using to track our progress.
+We will be using Github primarily for our project management.  Included in each of the respective repositories is a Projects section.  By clicking on the Projects button, you will be shown a Kanban style project management tool, which we will be using to track our progress.
+
+- [About Github Projects](https://help.github.com/articles/about-projects/)
+- [Backend Projects Page](https://github.com/udacityalumni/alumni-api/projects/1)
+- [Front end Projects Page](https://github.com/udacityalumni/alumni-client)
 
 
 ### Git
