@@ -17,32 +17,20 @@ TODO: Link to resources for communication here
   * Issue Tracking
 
 ### Collaborative Tools
-TODO: Link to guides for using collaboration tools here
-- Git
+Check out the section on [Team Wide Resources](https://github.com/udacityalumni/resources/wiki/Team-Wide-Resources)
 
 ### Documentation
-TODO: Link to guide for documentation tools and best practices here
-- Issue Tracker
-- Wiki
-- Readme
-- Self documenting code
+We will do our best to keep documentation in one place, however, that can be nearly impossible with a large distributed group.
+#### Issue Tracker
+We are using Github as our main tracker and are also using Waffle.io as an interface to the Github issues.
+- [Back End Issue Tracker](https://waffle.io/udacityalumni/alumni-api)
+- [Front End Issue Tracker](https://waffle.io/udacityalumni/alumni-client)
+#### Wiki
+This Wiki will be our documentation source of truth and we will be updating it often.  If you have a question for the group, please check here first as we may have already solved it.
 
 ## Technological Resources
 ### High Level App Architecture
-TODO: Describe high level architecture and link to page here.
-
-### Front End
-TODO: Describe architecture, technologies, style guides, etc. for Front End and link to page here.
-
-### Back End
-TODO: Describe architecture, technologies, style guides, etc. for Back End and link to page here.
-
-### Devops
-TODO: If need be, separate out DevOps concerns here.
+We will be using a very specific Architecture with these projects, which is well documented in the [diagram located here](https://github.com/udacityalumni/resources/wiki/High-Level-Architecture).
 
 ### QA / Code Reviews
-TODO: Link to resources for QA and code reviews here
-- Pre Hooks
-- Testing
-- Code Reviews
-- Automation
+Testing and QA is a main focus of our work.  Please [read here for an overview](https://github.com/udacityalumni/resources/wiki/Quality-Assurance).
