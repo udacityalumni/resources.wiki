@@ -1,7 +1,7 @@
 # Back End Resources
 
 ## Back End Team
-The official directory of the back end team is located here.
+The official directory of the back end team is located [here](https://github.com/orgs/udacityalumni/teams).
 
 ## Back End Project Management
 We are using Waffle.io for our project management, which syncs github issues.  
