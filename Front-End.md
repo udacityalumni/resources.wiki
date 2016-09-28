@@ -1,6 +1,10 @@
 ## Front End Resources
 ![Udacity Alumni Loves React](https://github.com/RyanCCollins/cdn/blob/master/alumni-webapp/udacity-heart-react.png?raw=true)
 
+## Project Management
+We will be using the Github issue trackers through Waffle.io, which serves as a UI to track tickets.
+- [Waffle Front End](https://waffle.io/udacityalumni/alumni-client)
+
 ### React
 React JS provides a declarative API for building dynamic html views. We intend to utilize React to its full potential as the main View library of our stack.
 
