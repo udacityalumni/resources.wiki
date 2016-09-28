@@ -1,5 +1,13 @@
 # Back End Resources
 
+## Back End Team
+The official directory of the back end team is located here.
+
+## Back End Project Management
+We are using Waffle.io for our project management, which syncs github issues.  
+- [Waffle Alumni Back End](https://waffle.io/udacityalumni/alumni-api)
+If you have any problems using the Waffle UI, don't hesitate to post an issue on the repository.
+
 ## Starter project
 A starter project containing all of the setup below has been provided and can be found [here](https://github.com/udacityalumni/alumni-api).
 
