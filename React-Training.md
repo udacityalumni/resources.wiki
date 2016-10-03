@@ -85,7 +85,7 @@ Containers sit on top of other components and take care of managing state for th
 
 This is a detailed overview of the container component lifecycle.  You can see more examples later on.
 
-![React Container Life Cycle](https://camo.githubusercontent.com/461765618c95d7d3d0941d767a95855cb5698195/687474703a2f2f7279616e73756b616c652e636f6d2f76697a2f74682f6a732f72656163746a735f636f6d706f6e656e745f6c6966656379636c652f696e697469616c5f72656e6465722e706e67)
+![React Container Life Cycle](http://image.slidesharecdn.com/fluxreact-kkbox-141226121203-conversion-gate02/95/introduce-flux-react-in-practices-kkbox-8-638.jpg?cb=1419802527)
 
 #### Components
 Components are the bits and pieces of your application.  They are reusable bits of UI that take properties and render HTML.  They are literally just JavaScript functions.  Let me say that again.  React components are _literally_ just JavaScript functions!  Within a component, you can write anything that is a JavaScript expression.  If you can type it into the node REPL, you can write it within your JSX.
