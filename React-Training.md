@@ -69,9 +69,27 @@ More Resources on JSX
 - Pages / Routes
 
 Redux
+The main purpose of Redux is to predictable manage state in your application.  We are using it extensively because we believe that it simplifies the process of building web applications and because it eliminates runtime exceptions almost completely when done correctly.  
+
+Redux itself is a tiny JavaScript library that literally only has 6 functions in the _entire_ API.  Redux differs from traditional MVC in a few big ways.  It combines Functional Reactive Programming, immutable data and the Elm Architecture into a powerhouse of a library.
+
+The three principles of Redux are
+1.  The state (data) of your whole application lives in a single JavaScript Object within a single Store.
+2. The data in your application is immutable, i.e. once set to a value cannot be changed.
+  - To change your state, you use dispatch actions that describe the mutation.
+3. The only way to change your data is through a [Pure Function](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976) known as a Reducer function. 
+
+The main principle of Redux is that all of the data in your app lives in one immutable object, which is maintained in a Singleton known as the Redux Store.  Having all of your application's State (data) in one place simplifies things greatly.
+
+Where Redux difers from MVC is it does not allow you to set data directly.  In other words, the data in your application needs to be immutable, i.e. not able to change values once set.  
 - Action Creators
 - Reducer functions
 - State Management
+
+Articles About Functional Programming
+- [Lessons learned from Functional Reactive Programming](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwid-py7lb_PAhXC4yYKHWBOBoAQFggjMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Flessons-learned-from-functional-reactive-programming-b3b6eb2410a4&usg=AFQjCNG49YSab36bT2tolzcori8ZXp0VKA&sig2=uTvPSx33bGdocmvVewdprQ)
+-[Embracing Immutable Architecture](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjKs8HOlb_PAhVMTSYKHaW2C4cQFggeMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Fembracing-immutable-architecture-dc04e3f08543&usg=AFQjCNH_Y2q9jebJbd3uOOTf7proaiyS9A&sig2=q8nmQ8_JlR8cwroeX0AZ3w)
+- [Three Principles of Redux](http://redux.js.org/docs/introduction/ThreePrinciples.html)
 
 Webpack
 - Loaders
