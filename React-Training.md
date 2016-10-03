@@ -248,7 +248,8 @@ Unidirectional Data Flow, called Flux by Facebook, or Elm Architecture, is just 
 
 ![Flux](https://cask.scotch.io/2014/10/duZH2Sz-437x500.png)
 
-The three principles of Redux are
+The three principles of Redux are..
+
 1.  The state (data) of your whole application lives in a single JavaScript Object within a single Store.
 2. The data in your application is immutable, i.e. once set to a value cannot be changed.
   - To change your state, you use dispatch actions that describe the mutation.
