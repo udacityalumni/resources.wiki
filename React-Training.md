@@ -5,10 +5,6 @@ Here is a [link to the Demo](https://www.youtube.com/watch?v=fr2Atq-y1Eg).
 
 During the demo, Ryan Collins and Andreas Daimainger will be talking about React and all of the details of the setup of our projects.  Ryan will be live coding one of the Udacity Alumni Web App's components to demonstrate how powerful and easy React and the tooling is.
 
-### Topics
-
-### Terminology
-
 ### React
 React is a declarative library made by the folks at Facebook that makes building complex web and mobile user interfaces a breeze.  React is not an MVC library, as it is only concerned with the view.  It allows you to describe your UI declaratively in a tree-like structure and makes it possible to build highly reusable UI components.  React exists only to do one thing and do it really well, which is to render HTML to the DOM.
 
