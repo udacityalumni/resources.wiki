@@ -198,11 +198,6 @@ NOTE: here we are using the [React Addons Update](https://facebook.github.io/rea
 
 - State Management
 
-Articles About Functional Programming
-- [Lessons learned from Functional Reactive Programming](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwid-py7lb_PAhXC4yYKHWBOBoAQFggjMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Flessons-learned-from-functional-reactive-programming-b3b6eb2410a4&usg=AFQjCNG49YSab36bT2tolzcori8ZXp0VKA&sig2=uTvPSx33bGdocmvVewdprQ)
--[Embracing Immutable Architecture](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjKs8HOlb_PAhVMTSYKHaW2C4cQFggeMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Fembracing-immutable-architecture-dc04e3f08543&usg=AFQjCNH_Y2q9jebJbd3uOOTf7proaiyS9A&sig2=q8nmQ8_JlR8cwroeX0AZ3w)
-- [Three Principles of Redux](http://redux.js.org/docs/introduction/ThreePrinciples.html)
-
 Webpack
 - Loaders
 - Babel
@@ -213,9 +208,29 @@ Webpack
   - [ESLint](http://eslint.org/) (You can also set this up in your editor to show you errors)
   - React Editor Plugins: Most editors have plenty of great packages for React and JSX.  We can send you a list of the ones we use, if you'd like.
 
+### More Resources
+Paid and Free Courses
+- [React Docs](https://facebook.github.io/react/docs/getting-started.html)
+- [Survive JS](https://survivejs.com/) Learn React, ES6 and Webpack in one place.  Highly recommended
+- [Learn Redux](https://learnredux.com/)
+- [ES6.io](https://es6.io/)
+- [React for Beginners](https://reactforbeginners.com/)
+- [React JS Program](http://www.reactjsprogram.com/)
+
+Redux
+- [Egghead Redux](https://egghead.io/courses/getting-started-with-redux)
+- [Egghead Redux Advanced](https://egghead.io/courses/building-react-applications-with-idiomatic-redux)
+
+Ecosystem
+- [React How-to](https://github.com/petehunt/react-howto) How to navigate the React Ecosystem.
+- [Advanced Javascript]()
+- [Web Tooling and Automation](https://www.udacity.com/course/web-tooling-automation--ud892)
+Articles About Functional Programming
+- [Lessons learned from Functional Reactive Programming](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwid-py7lb_PAhXC4yYKHWBOBoAQFggjMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Flessons-learned-from-functional-reactive-programming-b3b6eb2410a4&usg=AFQjCNG49YSab36bT2tolzcori8ZXp0VKA&sig2=uTvPSx33bGdocmvVewdprQ)
+-[Embracing Immutable Architecture](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjKs8HOlb_PAhVMTSYKHaW2C4cQFggeMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Fembracing-immutable-architecture-dc04e3f08543&usg=AFQjCNH_Y2q9jebJbd3uOOTf7proaiyS9A&sig2=q8nmQ8_JlR8cwroeX0AZ3w)
+- [Three Principles of Redux](http://redux.js.org/docs/introduction/ThreePrinciples.html)
+
 ### Demonstration
 For the demonstration, we will be creating a part of the actual alumni application. The part that we are going to be working on is the Single Post view, for viewing the content of one of the articles posted on the site.
 
 The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
-
-Below is 
