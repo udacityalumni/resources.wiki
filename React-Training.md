@@ -15,7 +15,7 @@ During the demo, Ryan Collins and Andreas Daimainger will be talking about React
 JSX is a fantastic syntax that makes writing React very fun and easy.  Just like with HTML, JSX lets you describe the structure of your UI as a Tree or Graph of connected nodes.
 Each JSX component must have only one parent DOM Node.
 
-![React DOM Tree](https://cdn.tutsplus.com/net/uploads/2013/11/component-dom-tree.png)
+![React DOM Tree](https://github.com/RyanCCollins/cdn/blob/master/misc/component-dom-tree.png?raw=true)
 
 ```
 // Good
