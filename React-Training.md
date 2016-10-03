@@ -79,22 +79,25 @@ More Resources on JSX
 - [JSX in depth](https://facebook.github.io/react/docs/jsx-in-depth.html)
 
 #### Containers (Higher order components)
-- State: Containers sit on top of other components and take care of managing state for their children components.
-- Component Lifecycle
-  - [React Docs on Component Lifecycle](https://facebook.github.io/react/docs/jsx-in-depth.html)
+Containers sit on top of other components and take care of managing state for their children components. Containers have a component lifecycle, which you can access when you create a class that extends React.Component.
 
+- [React Docs on Component Lifecycle](https://facebook.github.io/react/docs/jsx-in-depth.html)
+
+This is a detailed overview of the container component lifecycle.  You can see more examples later on.
 ![React Container Life Cycle](https://camo.githubusercontent.com/461765618c95d7d3d0941d767a95855cb5698195/687474703a2f2f7279616e73756b616c652e636f6d2f76697a2f74682f6a732f72656163746a735f636f6d706f6e656e745f6c6966656379636c652f696e697469616c5f72656e6465722e706e67)
 
-- Components
-Components are the bits and pieces of your application.  They are reusable bits of UI that take properties and render HTML.  They are literally just JavaScript functions.  
+#### Components
+Components are the bits and pieces of your application.  They are reusable bits of UI that take properties and render HTML.  They are literally just JavaScript functions.  Let me say that again.  React components are _literally_ just JavaScript functions!  Within a component, you can write anything that is a JavaScript expression.  If you can type it into the node REPL, you can write it within your JSX.
 
 It is recommended that when you create a component, the component is Stateless meaning that it does not handle any of its internal state.  These components are called stateless functional components
 
-- Stateless Functional Components:
+Stateless Functional Components:
 
-Take props and render UI.  Uses JSX and the virtual dom to make building UI very declarative.  Pure functions[Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976).
+Take props and render UI.  They are pure functions, meaning given the same input, they will always return the same output.  They use JSX and the Virtual DOM to make building UI very declarative and composable. Take a look at this article on [Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976) and this one on [stateless functional components](https://medium.com/@housecor/react-stateless-functional-components-nine-wins-you-might-have-overlooked-997b0d933dbc)
 
 ```
+// An example loading indicator component
+// Renders UI (html) as a pure function of props.
 const LoadingIndicator = ({
   isLoading,
   message,
@@ -122,7 +125,7 @@ LoadingIndicator.propTypes = {
 };
 ```
 
-- If you need to have internal state, you can also use a Class Component.  With ES6, arrow functions do not create Lexical Scope, so you would never reference `this` within one, but with a Class Component, you need to be wary of `this`.  That is outside the purview of this demo, but check below for more resources.
+If you need to have internal state, you can also use a Class Component.  With ES6, arrow functions do not create Lexical Scope, so you would never reference `this` within one, but with a Class Component, you need to be wary of `this`.  That is outside the purview of this demo, but check below for more resources.
 
 ```
 class LoadingIndicator extends Component {
@@ -375,7 +378,7 @@ For the demonstration, we will be creating a part of the actual Alumni applicati
 
 The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
 
-EDIT: So here is the mockup of our beautiful single article page
+So here is the mockup of our beautiful single article page
 
 ![Single Article Mockup](https://github.com/RyanCCollins/cdn/blob/master/misc/single-article.png?raw=true)
 
@@ -437,6 +440,20 @@ class SingleArticle extends Component {
   constructor() {
     super();
     this.handleClick = this.handleClick.bind(this);
+    this.state = {
+      isLoading: true,
+    },
+  }
+  componentDidMount() {
+    // Example lifecycle method
+    // You will use this to change state, or whatever
+    // and it will be called as soon as this component hits the real DOM.
+    // We can fake loading with a setTimeout.
+    setTimeout(() => {
+      this.state = {
+        isLoading: false,
+      }
+    }, 3000);
   }
   handleClick() {
     alert(`Hello!`);
@@ -444,6 +461,7 @@ class SingleArticle extends Component {
   render() {
     return (
       <div className={styles.singleArticle}>
+        {this.state.isLoading && <h1>Loading</h1>}
         <SingleArticleComponent
           onClickButton={this.handleClick}
           article={article}
