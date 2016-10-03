@@ -293,7 +293,7 @@ NOTE: here we are using the [React Addons Update](https://facebook.github.io/rea
 
 All of this comes styled out of the box and allows us to create our own custom components by fitting the Grommet components together like legos.
 
-We've created our own custom Fork of the grommet library, called grommet-udacity, which contains all of the grommet components, plus some customized style sheets and others.  We use this so that we can customize it as we go.  The grommet-udacity library is included with the project and is available on NPM.
+We've created our own custom Fork of the grommet library, called grommet-udacity, which contains all of the grommet components, plus some customized style sheets and others.  We use this so that we can customize it as we go.  The grommet-udacity library is included with the project and is available on [NPM as grommet-udacity](https://www.npmjs.com/package/grommet-udacity).
 
 I highly suggest leaving the [Grommet documentation website](https://grommet.github.io/) open while you are working.  That's what I do!
 
