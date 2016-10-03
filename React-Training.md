@@ -194,11 +194,35 @@ NOTE: here we are using the [React Addons Update](https://facebook.github.io/rea
 
 - State Management
 
-Webpack
+#### Grommet
+[Grommet](https://grommet.github.io/) is a UX library built on top of React.  It is the library I have been yearning for for a very long time.  It provides infinitely composable UI components that can be used to construct accessible user interfaces with React.  For example, the grommet library contains the following components: Section, Box (i.e. flexbox), Anchor, Button, etc. as well as some more higher level components like: Carousel, Form & FormFields, etc.
+
+All of this comes styled out of the box and allows us to create our own custom components by fitting the Grommet components together like legos.
+
+We've created our own custom Fork of the grommet library, called grommet-udacity, which contains all of the grommet components, plus some customized style sheets and others.  We use this so that we can customize it as we go.  The grommet-udacity library is included with the project and is available on NPM.
+
+I highly suggest leaving the [Grommet documentation website](https://grommet.github.io/) open while you are working.  That's what I do!
+
+#### Webpack
+We won't go too much into Webpack.  You likely will not have to touch the webpack config.  What you do need to know is why we use Webpack.
+
+One of the problems that has plagued JavaScript for an eternity is that it did not have a built in module system.  Other languages, such as Python and Ruby has modules built into them, so that you can store common functionality for reuse at a later time.  The web has been sorely lacking in this area.
+
+Using webpack, we have the power to bundle our JavaScript, CSS, Images and any other files into reusable modules.
+
 - Loaders
+Loaders allow you to load modules, both your own and modules on NPM.  We have a lot of loaders setup for this project to enable us to use React CSS Modules, load SVG and PNGs into JavaScript variables that you can interact with, etc.  There are also loaders that work to load React JSX and babel.  Most of this stuff is hidden away behind the scenes of the webpack configuration and will seem like magic when you start using it.
+
+Import / Export
+TBD
+
 - Babel
+Babel is a transpiler that turns new JavaScript (ES6) into old JavaScript that the browsers can understand.  I would suggest taking a course on ES6.  The project is already setup to use Babel, so you don't need to know too much about the configuration.
+
 - ES6 - Never write the word var or function again.
-- Devtools
+ES2015, sometimes referred to as ES6 is the latest JavaScript specification.  It is jampacked with some very useful features and totally transforms how you write JavaScript nowadays.  I would suggest that everyone who writes JavaScript should learn ES6 and have provided resources here to learn it.
+
+###E Devtools
   - [React Devtools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
   - [Redux Devtools](https://github.com/gaearon/redux-devtools)
   - [ESLint](http://eslint.org/) (You can also set this up in your editor to show you errors)
@@ -230,3 +254,5 @@ Articles About Functional Programming
 For the demonstration, we will be creating a part of the actual alumni application. The part that we are going to be working on is the Single Post view, for viewing the content of one of the articles posted on the site.
 
 The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
+
+
