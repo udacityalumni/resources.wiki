@@ -15,7 +15,7 @@ React is a declarative library made by the folks at Facebook that makes building
 React abstracts away all of the tricky and expensive DOM operations with what's known as the Virtual DOM.  The Virtual DOM is an in memory representation of the real DOM and React takes care of all the complexity of updating the DOM when things change. 
 
 #### Thinking in React
-Facebook has an article called ![https://facebook.github.io/react/docs/thinking-in-react.html](Thinking in React) that talks about the process of building UI with React.
+Facebook has an article called [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) that talks about the process of building UI with React.
 
 The general idea is that you break down your User Interface into components:
 > The first thing you'll want to do is to draw boxes around every component (and subcomponent) in the mock and give them all names. If you're working with a designer, they may have already done this, so go talk to them! Their Photoshop layer names may end up being the names of your React components!
