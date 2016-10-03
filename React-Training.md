@@ -24,7 +24,7 @@ JSX is a fantastic syntax that makes writing React very fun and easy.  Just like
 Each JSX component must have only one parent DOM Node.
 
 ![React DOM Tree](https://github.com/RyanCCollins/cdn/blob/master/misc/component-dom-tree.png?raw=true)
-
+![React Component Hierarchy](http://matthiasnehlsen.com/images/react-sse-chat.png)
 ```
 // Good
 const Component = () => (
@@ -85,7 +85,7 @@ Containers sit on top of other components and take care of managing state for th
 
 This is a detailed overview of the container component lifecycle.  You can see more examples later on.
 
-![React Container Life Cycle](http://image.slidesharecdn.com/fluxreact-kkbox-141226121203-conversion-gate02/95/introduce-flux-react-in-practices-kkbox-8-638.jpg?cb=1419802527)
+![React Container Life Cycle](https://staminaloops.github.io/undefinedisnotafunction/images/react-lifecycle.jpg)
 
 #### Components
 Components are the bits and pieces of your application.  They are reusable bits of UI that take properties and render HTML.  They are literally just JavaScript functions.  Let me say that again.  React components are _literally_ just JavaScript functions!  Within a component, you can write anything that is a JavaScript expression.  If you can type it into the node REPL, you can write it within your JSX.
