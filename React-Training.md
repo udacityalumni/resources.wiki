@@ -65,10 +65,66 @@ More Resources on JSX
 ![React Container Life Cycle](https://camo.githubusercontent.com/461765618c95d7d3d0941d767a95855cb5698195/687474703a2f2f7279616e73756b616c652e636f6d2f76697a2f74682f6a732f72656163746a735f636f6d706f6e656e745f6c6966656379636c652f696e697469616c5f72656e6465722e706e67)
 
 - Components
-  - Stateless Functional Components: Take props and render UI.  Uses JSX and the virtual dom to make building UI very declarative.  Pure functions[Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976).
-- Pages / Routes
+Components are the bits and pieces of your application.  They are reusable bits of UI that take properties and render HTML.  They are literally just JavaScript functions.  
 
-Redux
+It is recommended that when you create a component, the component is Stateless meaning that it does not handle any of its internal state.  These components are called stateless functional components
+
+- Stateless Functional Components: Take props and render UI.  Uses JSX and the virtual dom to make building UI very declarative.  Pure functions[Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976).
+
+```
+const LoadingIndicator = ({
+  isLoading,
+  message,
+}) => (
+  <Box
+    align="center"
+    justify="center"
+    className={styles.loadingIndicator}
+  >
+    {isLoading &&
+      <Box
+        align="center"
+        justify="center"
+      >
+        <Heading tag="h2" align="center">{message}</Heading>
+        <Spinning />
+      </Box>
+    }
+  </Box>
+);
+
+LoadingIndicator.propTypes = {
+  isLoading: PropTypes.bool.isRequired,
+  message: PropTypes.string.isRequired,
+};
+```
+
+- If you need to have internal state, you can also use a Class Component.  With ES6, arrow functions do not create Lexical Scope, so you would never reference `this` within one, but with a Class Component, you need to be wary of `this`.  That is outside the purview of this demo, but check below for more resources.
+
+```
+class LoadingIndicator extends Component {
+  render() {
+    const {
+      isLoading,
+      message,
+    } = this.props;
+    return (
+      <Box>
+        {... same as above}
+      </Box>
+    );
+  }
+}
+```
+
+- Pages / Routes
+Pages map directly to routes.  They exist only to make the organization of large applications easier.  Most of the time, a Page will have a child container and that's all. When using React Router, a library that makes it possible to have client-side routing with React apps, you will point your routes to a Page.
+
+```
+<Route path="/create-event" component={Pages.CreateEventPage} />
+```
+
+### Redux
 The main purpose of Redux is to predictable manage state in your application.  We are using it extensively because we believe that it simplifies the process of building web applications and because it eliminates runtime exceptions almost completely when done correctly.  
 
 Redux itself is a tiny JavaScript library that literally only has 6 functions in the _entire_ API.  Redux differs from traditional MVC in a few big ways.  It combines Functional Reactive Programming, immutable data and the Elm Architecture into a powerhouse of a library.
@@ -83,7 +139,38 @@ The main principle of Redux is that all of the data in your app lives in one imm
 
 Where Redux difers from MVC is it does not allow you to set data directly.  In other words, the data in your application needs to be immutable, i.e. not able to change values once set.  
 - Action Creators
-- Reducer functions
+Action creators are functions that take data and return actions, which are plain JavaScript objects.
+```
+// An example using ES5 functions
+function handleErrors(errors) {
+  return {
+    type: HANDLE_ERRORS,
+    errors,
+  }
+}
+// An example using ES6 fat arrow functions
+// And Object Literal Expressions
+const handleErrors = (errors) => ({
+  type: HANDLE_ERRORS,
+  errors,
+});
+```
+- Reducer Functions
+The job of the reducer function is to take your state, an action and return your next state.  You can think of this a lot like how the JavaScript [Array.prototype.reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce) works.
+
+```
+const landingReducer = (state = initialState, action) => {
+    switch (action.type) {
+      case types.HANDLE_ERRORS:
+        return update(state, {
+          errors: {
+            $set: action.errors,
+          },
+        });
+   }
+```
+NOTE: here we are using the [React Addons Update](https://facebook.github.io/react/docs/update.html) function to ensure that our state mutation is immutable.  You will also see people use Immutable.js and also `Object.assign` which all accomplish the same thing.
+
 - State Management
 
 Articles About Functional Programming
