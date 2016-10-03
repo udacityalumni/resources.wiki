@@ -73,7 +73,7 @@ className is referred to as a property, and as a React developer, you can use th
 <h1 className="my-class" fooBar={myObject} style={{ display: 'none' }}>Hello World</h1>
 ```
 
-JSX gets really fun to write.  For more, I definitely recommend the [AirBnb React Styleguide](https://github.com/airbnb/javascript/tree/master/react).  In fact, with our ESLint setup, we have this very style guide enabled.
+JSX gets really fun to write.  For more, I definitely recommend the [AirBnb React Styleguide](https://github.com/airbnb/javascript/tree/master/react).  In fact, with our ESLint setup, we have this very same style guide enabled.
 
 More Resources on JSX
 - [JSX in depth](https://facebook.github.io/react/docs/jsx-in-depth.html)
