@@ -77,3 +77,10 @@ Webpack
 - Loaders
 - Babel
 - ES6 - Never write the word var or function again.
+
+### Demonstration
+For the demonstration, we will be creating a part of the actual alumni application. The part that we are going to be working on is the Single Post view, for viewing the content of one of the articles posted on the site.
+
+The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
+
+Below is 
