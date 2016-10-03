@@ -486,3 +486,10 @@ export default cssModules(SingleArticle, styles);
 ```
 
 NOTE: the cssModules function is what applies the selector transformation for the CSS.  If that was not there, it would just export it normally with: `export default SingleArticle`.
+
+React Router takes care of updating the UI when you go to `/articles/1` in the browser.  It starts at the Page component and renders down the component hierarchy.
+
+Here is what the route looks like:
+```
+<Route path="/articles/:articleId" component={Pages.SingleArticlePage} />
+```
