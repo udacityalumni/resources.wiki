@@ -304,15 +304,44 @@ Using webpack, we have the power to bundle our JavaScript, CSS, Images and any o
 Loaders allow you to load modules, both your own and modules on NPM.  We have a lot of loaders setup for this project to enable us to use React CSS Modules, load SVG and PNGs into JavaScript variables that you can interact with, etc.  There are also loaders that work to load React JSX and babel.  Most of this stuff is hidden away behind the scenes of the webpack configuration and will seem like magic when you start using it.
 
 Import / Export
-TBD
+ES6 introduced a new module pattern into the JavaScript language.  Every single JavaScript file now can export one or more functions.  Each module has a default export that can be exported / imported like so
+```
+const Component = () => (...React);
+
+export default Component;
+
+// From the file where you want to use the module
+import Whatever from '../path-to/file.js';
+```
+
+ES6 also gives us multiple exports.  Within a file, to export an function, just prefix it with `export`
+```
+export const Foo = () => (...React...);
+
+export const myUtil = () => {..util..};
+
+export function bazBar() {
+  ...
+}
+
+// All of these can be imported in a number of ways:
+import * as myFunctions from './path-to/module/';
+// Or with destructuring
+import { Foo, myUtil } from './path-to/module/';
+Foo();
+//or with JSX
+<Foo />
+```
 
 - Babel
+
 Babel is a transpiler that turns new JavaScript (ES6) into old JavaScript that the browsers can understand.  I would suggest taking a course on ES6.  The project is already setup to use Babel, so you don't need to know too much about the configuration.
 
 - ES6 - Never write the word var or function again.
+
 ES2015, sometimes referred to as ES6 is the latest JavaScript specification.  It is jampacked with some very useful features and totally transforms how you write JavaScript nowadays.  I would suggest that everyone who writes JavaScript should learn ES6 and have provided resources here to learn it.
 
-###E Devtools
+### Devtools
   - [React Devtools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
   - [Redux Devtools](https://github.com/gaearon/redux-devtools)
   - [ESLint](http://eslint.org/) (You can also set this up in your editor to show you errors)
@@ -341,7 +370,8 @@ Articles About Functional Programming
 - [Three Principles of Redux](http://redux.js.org/docs/introduction/ThreePrinciples.html)
 
 ### Demonstration
-For the demonstration, we will be creating a part of the actual alumni application. The part that we are going to be working on is the Single Post view, for viewing the content of one of the articles posted on the site.
+
+For the demonstration, we will be creating a part of the actual Alumni application. The part that we are going to be working on is the Single Article View, for viewing the content of one of the articles posted on the site.
 
 The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
 
