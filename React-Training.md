@@ -244,7 +244,7 @@ The main purpose of Redux is to predictably manage state in your application.  W
 
 Redux itself is a tiny JavaScript library that literally only has 6 functions in the _entire_ API.  Redux differs from traditional MVC in a few big ways.  It combines Functional Reactive Programming, immutable data and the Elm Architecture into a powerhouse of a library.
 
-Unidirectional Data Flow, called Flux by Facebook, or Elm Architecture, is just brilliant.  It makes your apps so darn predictable.  After you learn the terminology and start using Redux, the recommended Flux implementation, you will wonder how you ever did things beforehand.
+Unidirectional Data Flow, called Flux by Facebook, or Elm Architecture, is just brilliant.  It makes your apps so darn predictable.  After you learn the terminology and start using Redux, the recommended Flux implementation, you will wonder how you ever did things beforehand.  If you're anything like me, you will want to use it in _every_ domain.
 
 ![Flux](https://cask.scotch.io/2014/10/duZH2Sz-437x500.png)
 
