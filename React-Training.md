@@ -158,6 +158,75 @@ class LoadingIndicator extends Component {
 }
 ```
 
+Behind the scenes back in the Virtual Dom, React has a very complex and powerful [Event System](https://facebook.github.io/react/docs/events.html).  It allows you to attach functions to events right in your JSX.  The convention is that you pass in a function from your container into a component.  This is how you [communicate between your components](https://facebook.github.io/react/tips/communicate-between-components.html) in the component hierarchy. 
+
+
+```
+import Box from 'grommet-udacity/components/Box';
+import Heading from 'grommet-udacity/components/Heading';
+import Section from 'grommet-udacity/components/Section';
+import Footer from 'grommet-udacity/components/Footer';
+import { UdacityLogo } from 'components';
+// Some stateless functional component
+const MyButton = ({ onClick }) => (
+  <button id="my-button" onClick={onClick}>
+    Click me!
+  </button>
+);
+
+// Another stateless functional component
+const MyInput = ({ value, onChange }) => (
+  <span>
+    <label htmlFor="my-input">My Input</label>
+     <input id="my-input" onChange={onChange} value={value} />
+  </span>
+);
+
+class Foobar extends Component {
+  constructor() {
+    super();
+    // In class containers, you need to bind functions to your lexical `this`
+    this.handleClick = this.handleClick.bind(this);
+    this.handleInput = this.handleInput.bind(this);
+    this.state = {
+      inputValue: '',
+    }
+  }
+  handleClick() {
+    // We can refer to the this.state.value
+    // As just value by using ES6 Destructuring
+    // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+    const { value } = this.state;
+    alert(`Woohoo! You entered: ${value}`);
+  }
+  handleInput(event) {
+    const value = event.target.value;
+    // React will re-render the component
+    // When you call setState.
+    // This will show the value of your input.
+    this.setState({ inputValue: value });
+  }
+  render() {
+    return (
+      <Section>
+        <Heading>
+          Udacity Rulz!
+        </Heading>
+        <UdacityLogo />
+        <Box>
+          <MyInput onChange={this.handleInput} value={this.state.value} />
+        </Box>
+        <Footer>
+          <Button onClick={this.handlClick}>
+            Click Me!
+          </Button>
+        </Footer>
+      </Section>
+    );
+  }
+}
+```
+
 - Pages / Routes:
 
 Pages map directly to routes.  They exist only to make the organization of large applications easier.  Most of the time, a Page will have a child container and that's all. When using React Router, a library that makes it possible to have client-side routing with React apps, you will point your routes to a Page.
