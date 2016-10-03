@@ -366,7 +366,8 @@ Redux
 
 Ecosystem
 - [React How-to](https://github.com/petehunt/react-howto) How to navigate the React Ecosystem.
-- [Advanced Javascript]()
+- [Advanced Javascript](https://frontendmasters.com/courses/advanced-javascript/)
+- [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) Literally the most comprehensive JavaScript book series available.
 - [Web Tooling and Automation](https://www.udacity.com/course/web-tooling-automation--ud892)
 Articles About Functional Programming
 - [Lessons learned from Functional Reactive Programming](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwid-py7lb_PAhXC4yYKHWBOBoAQFggjMAA&url=https%3A%2F%2Fmedium.com%2F%40ryancollinsio%2Flessons-learned-from-functional-reactive-programming-b3b6eb2410a4&usg=AFQjCNG49YSab36bT2tolzcori8ZXp0VKA&sig2=uTvPSx33bGdocmvVewdprQ)
