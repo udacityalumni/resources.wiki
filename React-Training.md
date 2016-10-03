@@ -493,3 +493,5 @@ Here is what the route looks like:
 ```
 <Route path="/articles/:articleId" component={Pages.SingleArticlePage} />
 ```
+
+Although the code produced during the demo is not quite production quality, it might serve as a good reference.  Take a look at [this branch](https://github.com/udacityalumni/alumni-client/tree/demo_rc_live_react) to check it out!
