@@ -182,7 +182,7 @@ const MyButton = ({ onClick }) => (
 const MyInput = ({ value, onChange }) => (
   <span>
     <label htmlFor="my-input">My Input</label>
-     <input id="my-input" onChange={onChange} value={value} />
+    <input id="my-input" onChange={onChange} value={value} />
   </span>
 );
 
