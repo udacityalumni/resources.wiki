@@ -90,7 +90,9 @@ Components are the bits and pieces of your application.  They are reusable bits 
 
 It is recommended that when you create a component, the component is Stateless meaning that it does not handle any of its internal state.  These components are called stateless functional components
 
-- Stateless Functional Components: Take props and render UI.  Uses JSX and the virtual dom to make building UI very declarative.  Pure functions[Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976).
+- Stateless Functional Components:
+
+Take props and render UI.  Uses JSX and the virtual dom to make building UI very declarative.  Pure functions[Pure Functions](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976).
 
 ```
 const LoadingIndicator = ({
@@ -124,6 +126,23 @@ LoadingIndicator.propTypes = {
 
 ```
 class LoadingIndicator extends Component {
+  constructor() {
+    super();
+    this.handleFooBar = this.handleFooBar.bind(this);
+    this.state = {
+       foobar: "bazfuzz",
+    };
+  }
+  handleFooBar() {
+    // In Containers, you sometimes have state.
+    // state is just like properties, as in it's any
+    // type of JavaScript data, except the main difference
+    // is you can change values using this.setState({});
+    // Redux takes away internal state, but we will get into that later.
+    this.setState({
+      foobar: "footang",
+    })
+  }
   render() {
     const {
       isLoading,
@@ -132,13 +151,15 @@ class LoadingIndicator extends Component {
     return (
       <Box>
         {... same as above}
+        {this.state.foobar}
       </Box>
     );
   }
 }
 ```
 
-- Pages / Routes
+- Pages / Routes:
+
 Pages map directly to routes.  They exist only to make the organization of large applications easier.  Most of the time, a Page will have a child container and that's all. When using React Router, a library that makes it possible to have client-side routing with React apps, you will point your routes to a Page.
 
 ```
@@ -146,7 +167,7 @@ Pages map directly to routes.  They exist only to make the organization of large
 ```
 
 ### Redux
-The main purpose of Redux is to predictable manage state in your application.  We are using it extensively because we believe that it simplifies the process of building web applications and because it eliminates runtime exceptions almost completely when done correctly.  
+The main purpose of Redux is to predictably manage state in your application.  We are using it extensively because we believe that it simplifies the process of building web applications and because it eliminates runtime exceptions almost completely when done correctly.  
 
 Redux itself is a tiny JavaScript library that literally only has 6 functions in the _entire_ API.  Redux differs from traditional MVC in a few big ways.  It combines Functional Reactive Programming, immutable data and the Elm Architecture into a powerhouse of a library.
 
