@@ -10,9 +10,21 @@ During the demo, Ryan Collins and Andreas Daimainger will be talking about React
 ### Terminology
 
 ### React
+React is a declarative library made by the folks at Facebook that makes building complex web and mobile user interfaces a breeze.  React is not an MVC library, as it is only concerned with the view.  It allows you to describe your UI declaratively in a tree-like structure and makes it possible to build highly reusable UI components.  React exists only to do one thing and do it really well, which is to render HTML to the DOM.
+
+React abstracts away all of the tricky and expensive DOM operations with what's known as the Virtual DOM.  The Virtual DOM is an in memory representation of the real DOM and React takes care of all the complexity of updating the DOM when things change. 
+
+#### Thinking in React
+Facebook has an article called ![https://facebook.github.io/react/docs/thinking-in-react.html](Thinking in React) that talks about the process of building UI with React.
+
+The general idea is that you break down your User Interface into components:
+> The first thing you'll want to do is to draw boxes around every component (and subcomponent) in the mock and give them all names. If you're working with a designer, they may have already done this, so go talk to them! Their Photoshop layer names may end up being the names of your React components!
+
+When we get into the demonstration, we will talk about the process of breaking down our mockup into components and containers.  This article is a must read.
 
 #### JSX
-JSX is a fantastic syntax that makes writing React very fun and easy.  Just like with HTML, JSX lets you describe the structure of your UI as a Tree or Graph of connected nodes.
+JSX is a fantastic syntax that makes writing React very fun and easy.  Just like with HTML, JSX lets you describe the structure of your UI as a Tree or Graph of connected nodes.  It is yet another abstraction that takes you further away from the metal, so to speak, and lets you declaratively describe your UI.
+
 Each JSX component must have only one parent DOM Node.
 
 ![React DOM Tree](https://github.com/RyanCCollins/cdn/blob/master/misc/component-dom-tree.png?raw=true)
@@ -31,7 +43,7 @@ const Component = () => (
 );
 ```
 
-It gets compiled into regular JavaScript objects.  For example
+JSX gets compiled into regular JavaScript objects that React can understand and render HTML from.  For example
 
 ```
 // JSX
@@ -53,6 +65,19 @@ const App = (
   )
 );
 ```
+
+A few things to note.  Almost all html is valid React JSX.  However, you cannot use the `class` keyword, so you will see people using className, which React converts into class.
+```
+<h1 className="my-class">Hello World</h1>
+```
+
+className is referred to as a property, and as a React developer, you can use the built in properties and even define your own.  A property is _any_ JavaScript value, i.e. String, Object, Array, etc.
+
+```
+<h1 className="my-class" fooBar={myObject} style={{ display: 'none' }}>Hello World</h1>
+```
+
+JSX gets really fun to write.  For more, I definitely recommend the [AirBnb React Styleguide](https://github.com/airbnb/javascript/tree/master/react).  In fact, with our ESLint setup, we have this very style guide enabled.
 
 More Resources on JSX
 - [JSX in depth](https://facebook.github.io/react/docs/jsx-in-depth.html)
@@ -182,6 +207,11 @@ Webpack
 - Loaders
 - Babel
 - ES6 - Never write the word var or function again.
+- Devtools
+  - [React Devtools](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi)
+  - [Redux Devtools](https://github.com/gaearon/redux-devtools)
+  - [ESLint](http://eslint.org/) (You can also set this up in your editor to show you errors)
+  - React Editor Plugins: Most editors have plenty of great packages for React and JSX.  We can send you a list of the ones we use, if you'd like.
 
 ### Demonstration
 For the demonstration, we will be creating a part of the actual alumni application. The part that we are going to be working on is the Single Post view, for viewing the content of one of the articles posted on the site.
