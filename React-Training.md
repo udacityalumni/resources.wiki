@@ -244,15 +244,16 @@ The main purpose of Redux is to predictably manage state in your application.  W
 
 Redux itself is a tiny JavaScript library that literally only has 6 functions in the _entire_ API.  Redux differs from traditional MVC in a few big ways.  It combines Functional Reactive Programming, immutable data and the Elm Architecture into a powerhouse of a library.
 
+Unidirectional Data Flow, called Flux by Facebook, or Elm Architecture, is just brilliant.  It makes your apps so darn predictable.  After you learn the terminology and start using Redux, the recommended Flux implementation, you will wonder how you ever did things beforehand.
+
+![Flux](https://cask.scotch.io/2014/10/duZH2Sz-437x500.png)
+
 The three principles of Redux are
 1.  The state (data) of your whole application lives in a single JavaScript Object within a single Store.
 2. The data in your application is immutable, i.e. once set to a value cannot be changed.
   - To change your state, you use dispatch actions that describe the mutation.
 3. The only way to change your data is through a [Pure Function](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-pure-function-d1c076bec976) known as a Reducer function. 
 
-The main principle of Redux is that all of the data in your app lives in one immutable object, which is maintained in a Singleton known as the Redux Store.  Having all of your application's State (data) in one place simplifies things greatly.
-
-Where Redux difers from MVC is it does not allow you to set data directly.  In other words, the data in your application needs to be immutable, i.e. not able to change values once set.  
 - Action Creators
 Action creators are functions that take data and return actions, which are plain JavaScript objects.
 ```
