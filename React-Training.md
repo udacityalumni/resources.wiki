@@ -345,4 +345,144 @@ For the demonstration, we will be creating a part of the actual alumni applicati
 
 The goal of the demonstration is to show how you go about creating UI with React and the tooling.  We will also be discussing the basics of React and the React ecosystem as a whole.
 
+EDIT: So here is the mockup of our beautiful single article page
 
+![Single Article Mockup](https://github.com/RyanCCollins/cdn/blob/master/misc/single-article.png?raw=true)
+
+Here is the code from the demo
+
+The first thing we did was generate a page, which routes directly to the `/articles/1` route
+```
+import React from 'react';
+import cssModules from 'react-css-modules';
+import styles from './index.module.scss';
+import { SingleArticleContainer } from 'containers';
+
+// Pages map directly to Routes, i.e. one page equals on Route
+const SingleArticlePage = () => (
+  <div className={styles.container}>
+    <SingleArticleContainer />
+  </div>
+);
+
+export default cssModules(SingleArticlePage, styles);
+```
+
+Here is our container, with some JSON for rendering the article.  Note for the sake of the demo, we did not access the API.  We can go over that when we do a Redux demo.
+
+```
+import React, { Component } from 'react';
+import Heading from 'grommet-udacity/components/Heading';
+import { SingleArticle as SingleArticleComponent } from 'components';
+
+const article = {
+    id: 1,
+    title: "Creditable coverage Hcfa common procedure coding system Group health plan",
+    "featured": false,
+    "spotlighted": true,
+    "content": "Care plan eligible dependent free-look period waiting period incurral date board certified health care provider HCPCS. Agent of record PCP limited policy morbidity me...",
+    "feature_image": "https://robohash.org/magnietnon.png?size=300x300",
+    "status": "published",
+    "slug": "creditable-coverage-hcfa-common-procedure-coding-system-group-health-plan",
+    "user": {
+      "id": 3,
+      "email": "andreas@gmail.com",
+      "created_at": "2016-09-30T02:39:57.297Z",
+      "updated_at": "2016-10-03T18:49:42.965Z",
+      "name": "Andreas Daimainger",
+      "avatar": "https://avatars3.githubusercontent.com/u/13679375?v=3&s=466",
+      "role": "user"
+    },
+    "created_at": "2016-09-30T02:39:57.333Z",
+    "updated_at": "2016-09-30T02:42:00.487Z",
+    "tags": [
+      'Open Source',
+      'Demonstration',
+      'Accomplishments',
+      'Collaboration',
+    ],
+};
+
+class SingleArticle extends Component {
+  constructor() {
+    super();
+    this.handleClick = this.handleClick.bind(this);
+  }
+  handleClick() {
+    alert(`Hello!`);
+  }
+  render() {
+    return (
+      <div className={styles.singleArticle}>
+        <SingleArticleComponent
+          onClickButton={this.handleClick}
+          article={article}
+        />
+      </div>
+    );
+  }
+}
+
+export default SingleArticle;
+```
+
+And finally, our Stateless functional component, which renders the Article
+```
+import React, { PropTypes } from 'react';
+import styles from './index.module.scss';
+import cssModules from 'react-css-modules';
+import Heading from 'grommet-udacity/components/Heading';
+import Box from 'grommet-udacity/components/Box';
+import Article from 'grommet-udacity/components/Article';
+import Image from 'grommet-udacity/components/Image';
+import Paragraph from 'grommet-udacity/components/Paragraph';
+import Button from 'grommet-udacity/components/Button';
+
+const Tag = ({
+  label,
+}) => (
+  <span>
+    <Button>
+      {label}
+    </Button>
+  </span>
+);
+
+const SingleArticle = ({
+  article,
+  onClickButton,
+  name,
+}) => (
+  <div className={styles.singleArticle}>
+    <Heading className={styles.heading} align="center" tag="h1">
+      {article.title}
+    </Heading>
+    <Image src={article.feature_image} />
+    <Box align="center" justify="center" size="large" pad={{ horizontal: 'small' }}>
+      <Article align="center">
+        <Paragraph>
+          {article.content}
+        </Paragraph>
+      </Article>
+    </Box>
+    <Box
+      align="center"
+      justify="center"
+    >
+      {article.tags.map((tag, i) =>
+        <Tag key={i} label={tag} />
+      )}
+    </Box>
+    <Button onClick={() => onClickButton(name)} label="Button" />
+  </div>
+);
+
+SingleArticle.propTypes = {
+  article: PropTypes.object.isRequired,
+  onClickButton: PropTypes.func.isRequired,
+};
+
+export default cssModules(SingleArticle, styles);
+```
+
+NOTE: the cssModules function is what applies the selector transformation for the CSS.  If that was not there, it would just export it normally with: `export default SingleArticle`.
