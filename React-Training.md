@@ -218,7 +218,7 @@ class Foobar extends Component {
         </Heading>
         <UdacityLogo />
         <Box>
-          <MyInput onChange={this.handleInput} value={this.state.value} />
+          <MyInput onChange={this.handleInput} value={this.state.inputValue} />
         </Box>
         <Footer>
           <Button onClick={this.handlClick}>
