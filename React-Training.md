@@ -221,7 +221,7 @@ class Foobar extends Component {
           <MyInput onChange={this.handleInput} value={this.state.inputValue} />
         </Box>
         <Footer>
-          <Button onClick={this.handlClick}>
+          <Button onClick={this.handleClick}>
             Click Me!
           </Button>
         </Footer>
