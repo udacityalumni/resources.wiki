@@ -311,7 +311,7 @@ const landingReducer = (state = initialState, action) => {
 ```
 NOTE: here we are using the [React Addons Update](https://facebook.github.io/react/docs/update.html) function to ensure that our state mutation is immutable.  You will also see people use Immutable.js and also `Object.assign` which all accomplish the same thing.
 
-- State Management
+The [Redux Documentation](http://redux.js.org/docs/faq/Reducers.html) about Reducers.
 
 #### Grommet
 [Grommet](https://grommet.github.io/) is a UX library built on top of React.  It is the library I have been yearning for for a very long time.  It provides infinitely composable UI components that can be used to construct accessible user interfaces with React.  For example, the grommet library contains the following components: Section, Box (i.e. flexbox), Anchor, Button, etc. as well as some more higher level components like: Carousel, Form & FormFields, etc.
