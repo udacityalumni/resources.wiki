@@ -267,8 +267,19 @@ This complexity is difficult to handle as **we're mixing two concepts** that are
 
 Following in the steps of [Flux](http://facebook.github.io/flux), [CQRS](http://martinfowler.com/bliki/CQRS.html), and [Event Sourcing](http://martinfowler.com/eaaDev/EventSourcing.html), **Redux attempts to make state mutations predictable** by imposing certain restrictions on how and when updates can happen. These restrictions are reflected in the [three principles](ThreePrinciples.md) of Redux.
 
-- Action Creators
-Action creators are functions that take data and return actions, which are plain JavaScript objects.
+### Units in Redux
+#### Actions
+**Actions** are payloads of information that send data from your application to your store. They are the *only* source of information for the store. You send them to the store using [`store.dispatch()`](../api/Store.md#dispatch).
+
+Actions are plain JavaScript objects. Actions must have a `type` property that indicates the type of action being performed. Types should typically be defined as string constants. Once your app is large enough, you may want to move them into a separate module.
+
+```js
+import { ADD_FOO_BAR, REMOVE_FOO_BAR, HANDLE_ERRORS } from '../constants'
+```
+
+#### Action Creators
+
+Action creators are functions that take data and return actions.
 ```
 // An example using ES5 functions
 function handleErrors(errors) {
@@ -285,7 +296,7 @@ const handleErrors = (errors) => ({
 });
 ```
 - Reducer Functions
-The job of the reducer function is to take your state, an action and return your next state.  You can think of this a lot like how the JavaScript [Array.prototype.reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce) works.
+The job of the reducer function is to take your current state, an action and return your next state.  You can think of this a lot like how the JavaScript [Array.prototype.reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Reduce) works.  The main principle of the reducer is that the functions must be pure, i.e. they must not have observable side effects or mutations.
 
 ```
 const landingReducer = (state = initialState, action) => {
