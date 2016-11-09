@@ -7,15 +7,6 @@ This wiki serves as a source of truth for the alumni web application project. We
 # Project Resources
 
 ## Team Wide Resources
-### Communication
-TODO: Link to resources for communication here
-- Slack
-  * Setting up webhooks
-- Email List
-- Scrum
-  * Standups
-  * Issue Tracking
-
 ### Collaborative Tools
 Check out the section on [Team Wide Resources](https://github.com/udacityalumni/resources/wiki/Team-Wide-Resources)
 
